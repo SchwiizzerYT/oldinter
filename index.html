@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Old Inter — Classic Web Interfaces</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,7 +25,7 @@
     <!-- HOMEPAGE VIEW -->
     <section id="site-home-view" class="site-view active">
       <div class="home-hero">
-        <div class="hero-eyebrow">Digital Design Museum — 37 Exhibits</div>
+        <div class="hero-eyebrow">Digital Design Museum — 39 Exhibits</div>
         <h1>Explore the early web</h1>
         <p>Select a platform below to inspect and interact with its original launch-era interface, preserved with authentic layouts, colors, and typography.</p>
       </div>
@@ -362,6 +363,24 @@
           </div>
           <span class="social-card-action">Open Interface</span>
         </button>
+
+        <button type="button" class="social-card-btn active-platform" id="open-render-btn">
+          <div class="social-logo-box rnd-old-logo-badge">Render</div>
+          <div class="social-card-info">
+            <span class="social-card-title">Render</span>
+            <span class="social-card-year">2019 Interface</span>
+          </div>
+          <span class="social-card-action">Open Interface</span>
+        </button>
+
+        <button type="button" class="social-card-btn active-platform" id="open-spotify-btn">
+          <div class="social-logo-box sp-old-logo-badge">Spotify</div>
+          <div class="social-card-info">
+            <span class="social-card-title">Spotify</span>
+            <span class="social-card-year">2008 Interface</span>
+          </div>
+          <span class="social-card-action">Open Interface</span>
+        </button>
       </div>
 
       <!-- Coming Soon Section -->
@@ -376,12 +395,6 @@
             <div class="upcoming-year">2003</div>
             <h3>Steam</h3>
             <p>Early olive-green PC gaming client and digital storefront.</p>
-          </article>
-
-          <article class="upcoming-card">
-            <div class="upcoming-year">2008</div>
-            <h3>Spotify</h3>
-            <p>Classic dark-gray desktop music streaming player.</p>
           </article>
         </div>
       </section>
@@ -2001,6 +2014,38 @@
           </div>
         </div>
         <div class="ig-phone-home-btn"></div>
+      </div>
+    </section>
+    <!-- RENDER 2019 EXHIBIT VIEW -->
+    <section id="site-render-view" class="site-view">
+      <div class="exhibit-topbar"><button type="button" class="back-home-btn" data-back-home>&larr; Back to Old Inter</button></div>
+      <div class="showcase-meta"><div class="meta-badge">Exhibit 38</div><h1>Render (2019)</h1><p class="meta-description">Launched in 2019 as a modern cloud platform with instant Git deploys, static sites, and managed web services.</p></div>
+      <div class="browser-frame">
+        <div class="browser-chrome"><div class="browser-controls"><span class="control-dot"></span><span class="control-dot"></span><span class="control-dot"></span></div><div class="browser-address-bar"><span class="address-protocol">https://</span><span class="address-url">dashboard.render.com/</span></div></div>
+        <div class="rnd-viewport">
+          <header class="rnd-header"><span class="rnd-logo">Render</span><span>Dashboard</span></header>
+          <div class="rnd-services">
+            <div class="rnd-service"><strong>old-inter-web</strong><span>Static Site — Live</span></div>
+            <div class="rnd-service"><strong>api-backend</strong><span>Web Service — Live</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPOTIFY 2008 EXHIBIT VIEW -->
+    <section id="site-spotify-view" class="site-view">
+      <div class="exhibit-topbar"><button type="button" class="back-home-btn" data-back-home>&larr; Back to Old Inter</button></div>
+      <div class="showcase-meta"><div class="meta-badge">Exhibit 39</div><h1>Spotify (2008)</h1><p class="meta-description">Launched in October 2008 with a classic dark-gray desktop player, green accents, and instant music streaming.</p></div>
+      <div class="browser-frame">
+        <div class="browser-chrome"><div class="browser-controls"><span class="control-dot"></span><span class="control-dot"></span><span class="control-dot"></span></div><div class="browser-address-bar"><span class="address-protocol">app://</span><span class="address-url">spotify-2008</span></div></div>
+        <div class="sp-viewport">
+          <div class="sp-sidebar"><strong>Spotify</strong><div>Search</div><div>Play Queue</div><div>Top Lists</div></div>
+          <div class="sp-main">
+            <div class="sp-track"><span>1. Viva La Vida — Coldplay</span><span>4:02</span></div>
+            <div class="sp-track"><span>2. Around the World — Daft Punk</span><span>7:09</span></div>
+            <div class="sp-track"><span>3. Mr. Brightside — The Killers</span><span>3:42</span></div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
