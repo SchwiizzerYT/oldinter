@@ -39,6 +39,8 @@ document.addEventListener("DOMContentLoaded", () => {
     firefox: document.getElementById("site-firefox-view"),
     playmarket: document.getElementById("site-playmarket-view"),
     appstore: document.getElementById("site-appstore-view"),
+    render: document.getElementById("site-render-view"),
+    spotify: document.getElementById("site-spotify-view"),
   };
 
   const navHomeLink = document.getElementById("nav-home-link");
@@ -99,6 +101,8 @@ document.addEventListener("DOMContentLoaded", () => {
     "open-firefox-btn": "firefox",
     "open-playmarket-btn": "playmarket",
     "open-appstore-btn": "appstore",
+    "open-render-btn": "render",
+    "open-spotify-btn": "spotify",
   };
 
   Object.keys(platformButtons).forEach((btnId) => {
